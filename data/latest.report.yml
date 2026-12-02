@@ -7,7 +7,7 @@ about:
   latestVersion: "v2.5.1"
   latestRelease: "v2.5.1"
   latestPrerelease: ""
-  collectedAt: 2026-12-01T15:58:28Z
+  collectedAt: 2026-12-02T21:54:21Z
 timeline:
   created: 2026-02-19
   lastCommit: 2026-11-26
@@ -15,12 +15,12 @@ timeline:
   lastRelease: 2026-11-07
   lastPrerelease: 
 popularity:
-  star: 124008
-  watcher: 304
-  fork: 8389
+  star: 124661
+  watcher: 303
+  fork: 8441
   release: 9
   contributor: 22
-  pullRequest: 130
+  pullRequest: 123
   issue: 94
 language:
   JavaScript: 3095190
@@ -30,63 +30,63 @@ language:
 totalBytes: 5103795
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 2
-    mergedPR: 9
-    openPR: 19
+    mergedPR: 8
+    openPR: 12
     closedIssue: 6
     openIssue: 19
     commit: 6
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 9
     mergedPR: 36
-    openPR: 19
+    openPR: 12
     closedIssue: 23
     openIssue: 20
     commit: 106
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 9
     mergedPR: 44
-    openPR: 19
-    closedIssue: 31
+    openPR: 12
+    closedIssue: 30
     openIssue: 20
     commit: 121
   last180d:
-    since: 2026-06-04
+    since: 2026-06-05
     release: 9
     mergedPR: 61
-    openPR: 19
+    openPR: 12
     closedIssue: 52
     openIssue: 20
     commit: 177
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 9
     mergedPR: 65
-    openPR: 19
+    openPR: 12
     closedIssue: 74
     openIssue: 20
     commit: 274
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 9
     mergedPR: 65
-    openPR: 19
+    openPR: 12
     closedIssue: 74
     openIssue: 20
     commit: 328
 total:
   release: 9
   mergedPR: 65
-  openPR: 20
+  openPR: 13
   closedIssue: 74
   openIssue: 20
   commit: 328
 ---
 path: /home/runner/.x-repo/github.com/Leonxlnx/taste-skill
-collectedAt: 2026-12-01T15:58:34Z
+collectedAt: 2026-12-02T21:54:27Z
 loc:
   Json:
     code: 49760
