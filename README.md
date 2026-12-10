@@ -37,7 +37,7 @@ Total: **109,522** lines of code across **1462** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 127,405 · **Forks**: 8,655 · **Open issues**: 102 · **Contributors**: 22
+- **Stars**: 127,879 · **Forks**: 8,683 · **Open issues**: 102 · **Contributors**: 22
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **109,522** lines of code across **1462** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 2 | 13 | 6 | 21 | 5 |
-| last60d | 2026-10-10 | 9 | 28 | 13 | 28 | 22 | 90 |
-| 90d | 2026-09-10 | 9 | 43 | 13 | 36 | 22 | 119 |
-| last180d | 2026-06-12 | 9 | 57 | 13 | 55 | 22 | 173 |
-| 360d | 2025-12-14 | 9 | 65 | 13 | 80 | 22 | 274 |
-| last720d | 2024-12-19 | 9 | 65 | 13 | 80 | 22 | 328 |
+| 30d | 2026-11-10 | 0 | 2 | 13 | 6 | 20 | 5 |
+| last60d | 2026-10-11 | 9 | 28 | 13 | 28 | 22 | 90 |
+| 90d | 2026-09-11 | 9 | 43 | 13 | 36 | 22 | 119 |
+| last180d | 2026-06-13 | 9 | 57 | 13 | 55 | 22 | 173 |
+| 360d | 2025-12-15 | 9 | 65 | 13 | 80 | 22 | 274 |
+| last720d | 2024-12-20 | 9 | 65 | 13 | 80 | 22 | 328 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for taste-skill lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:15:00Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:35:24Z._
