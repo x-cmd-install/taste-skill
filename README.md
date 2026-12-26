@@ -14,7 +14,7 @@ x install taste-skill
 
 ## Code insight
 
-Total: **342,268** lines of code across **2894** files in the top 5 languages.
+Total: **342,256** lines of code across **2893** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -22,7 +22,7 @@ Total: **342,268** lines of code across **2894** files in the top 5 languages.
 | Json | 116,286 | 0 | 15 | 237 |
 | Html | 57,174 | 1,408 | 961 | 785 |
 | Css | 21,589 | 4,719 | 1,240 | 182 |
-| Svg | 6,081 | 28 | 3 | 975 |
+| Svg | 6,069 | 27 | 3 | 974 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **342,268** lines of code across **2894** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.6.0` (2026-12-17)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-25
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 133,334 · **Forks**: 9,071 · **Open issues**: 116 · **Contributors**: 25
+- **Stars**: 133,653 · **Forks**: 9,086 · **Open issues**: 116 · **Contributors**: 25
 
 ## Totals (cumulative)
 
-- **Releases**: 10 · **Merged PRs**: 74 · **Open PRs**: 33 · **Closed issues**: 89 · **Open issues**: 27 · **Commits**: 2111
+- **Releases**: 10 · **Merged PRs**: 75 · **Open PRs**: 33 · **Closed issues**: 89 · **Open issues**: 27 · **Commits**: 2113
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 1 | 9 | 33 | 5 | 22 | 1588 |
-| last60d | 2026-10-26 | 3 | 20 | 33 | 23 | 27 | 1683 |
-| 90d | 2026-09-26 | 10 | 46 | 33 | 39 | 27 | 1753 |
-| last180d | 2026-06-28 | 10 | 64 | 33 | 63 | 27 | 1789 |
-| 360d | 2025-12-30 | 10 | 74 | 33 | 89 | 27 | 1917 |
-| last720d | 2025-01-04 | 10 | 74 | 33 | 89 | 27 | 2111 |
+| 30d | 2026-11-26 | 1 | 9 | 33 | 5 | 22 | 1589 |
+| last60d | 2026-10-27 | 3 | 21 | 33 | 23 | 27 | 1684 |
+| 90d | 2026-09-27 | 10 | 47 | 33 | 39 | 27 | 1754 |
+| last180d | 2026-06-29 | 10 | 65 | 33 | 63 | 27 | 1790 |
+| 360d | 2025-12-31 | 10 | 75 | 33 | 89 | 27 | 1918 |
+| last720d | 2025-01-05 | 10 | 75 | 33 | 89 | 27 | 2113 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for taste-skill lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T05:46:25Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:40:53Z._
