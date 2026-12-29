@@ -38,22 +38,22 @@ Total: **342,256** lines of code across **2893** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 134,326 · **Forks**: 9,138 · **Open issues**: 119 · **Contributors**: 25
+- **Stars**: 134,727 · **Forks**: 9,174 · **Open issues**: 124 · **Contributors**: 25
 
 ## Totals (cumulative)
 
-- **Releases**: 10 · **Merged PRs**: 75 · **Open PRs**: 41 · **Closed issues**: 89 · **Open issues**: 30 · **Commits**: 2113
+- **Releases**: 10 · **Merged PRs**: 75 · **Open PRs**: 46 · **Closed issues**: 89 · **Open issues**: 35 · **Commits**: 2113
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 1 | 8 | 39 | 5 | 23 | 1587 |
-| last60d | 2026-10-29 | 3 | 19 | 41 | 22 | 30 | 1662 |
-| 90d | 2026-09-29 | 10 | 46 | 41 | 39 | 30 | 1753 |
-| last180d | 2026-07-01 | 10 | 65 | 41 | 61 | 30 | 1787 |
-| 360d | 2026-01-02 | 10 | 75 | 41 | 89 | 30 | 1918 |
-| last720d | 2025-01-07 | 10 | 75 | 41 | 89 | 30 | 2113 |
+| 30d | 2026-11-29 | 1 | 8 | 40 | 4 | 27 | 1587 |
+| last60d | 2026-10-30 | 3 | 19 | 46 | 22 | 34 | 1662 |
+| 90d | 2026-09-30 | 10 | 46 | 46 | 39 | 35 | 1753 |
+| last180d | 2026-07-02 | 10 | 65 | 46 | 61 | 35 | 1787 |
+| 360d | 2026-01-03 | 10 | 75 | 46 | 89 | 35 | 1918 |
+| last720d | 2025-01-08 | 10 | 75 | 46 | 89 | 35 | 2113 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for taste-skill lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:01:42Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:06:22Z._
